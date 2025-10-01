@@ -1,0 +1,30 @@
+<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="Kalkulator" Height="250" Width="400">
+    <StackPanel HorizontalAlignment="Center">
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Margin="5" Padding="5px">Podaj liczbe</TextBlock>
+            <TextBox Margin="5" x:Name="wpisanyText" Padding="5px" Width="90"></TextBox>
+        </StackPanel>
+        <ComboBox Margin="5" x:Name="lista">
+        <ComboBoxItem Padding="5px">Silnia</ComboBoxItem>
+        <ComboBoxItem Padding="5px">SumaCyfr</ComboBoxItem>
+        <ComboBoxItem Padding="5px">CzyPierwsza</ComboBoxItem>
+        </ComboBox>
+        <Button Padding="5px" Margin="5" Width="90" Click="Button_Click">Oblicz</Button>
+        <StackPanel Orientation="Horizontal">
+            <TextBox Margin="5" Width="100" x:Name="liczba1"></TextBox>
+            <TextBox Margin="5" Width="100" x:Name="liczba2"></TextBox>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Margin="5" Click="Button_Click_1">NWD</Button>
+            <Button Margin="5" Click="Button_Click_1">NWW</Button>
+            
+        </StackPanel>
+    </StackPanel>
+</Window>
